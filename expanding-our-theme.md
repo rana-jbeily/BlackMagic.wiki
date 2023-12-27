@@ -2,6 +2,7 @@ For more details about this topic you may find the updated documentation here.
 https://developer.wordpress.org/themes/basics/template-hierarchy/
 
 also this is an image that will explain exactly what we are talking about.
+![Screenshot-2019-01-23-00 20 04](https://github.com/rana-jbeily/BlackMagicTheme/assets/8089881/f2d943bb-b438-4ca6-a054-9d794d217bdb)
 
 
 ## For static pages:
