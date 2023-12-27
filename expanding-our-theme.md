@@ -1,3 +1,9 @@
+For more details about this topic you may find the updated documentation here.
+https://developer.wordpress.org/themes/basics/template-hierarchy/
+
+also this is an image that will explain exactly what we are talking about.
+
+
 ## For static pages:
 * page.php trumps index.php when looking at a static page
 * home.php trumps index.php and page.php when the main blog post listing is viewed
