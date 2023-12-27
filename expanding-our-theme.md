@@ -17,11 +17,9 @@
 template file called single-product.php for viewing individual product details.
 This can be useful if you want to display different metadata or have a different
 layout for custom post types.
- 
 
 #### single-attachment.php trumps single.php when an attachment is viewed.
 In turn, attachment.php trumps single-attachment.php
- 
 
 #### A custom MIME_type page trumps attachment.php when attachments of a
 * given MIME_type are viewed. For example you could use image.php or video.
