@@ -1,7 +1,7 @@
 ## For static pages:
-*  page.php trumps index.php when looking at a static page
-*  home.php trumps index.php and page.php when the main blog post listing is viewed
-*  front-page.php trumps index.php and home.php when the front page is
+* page.php trumps index.php when looking at a static page
+* home.php trumps index.php and page.php when the main blog post listing is viewed
+* front-page.php trumps index.php and home.php when the front page is
 
 ## being viewed, whether that's a static page or the blog post listing
 *  A custom template page-slug or page-ID page, such as page-about.php,
